@@ -1,0 +1,22 @@
+{
+  "name": "@local/dsh-game-team",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Eight game-development agent presets: producer-led team with separated design, engineering, art, UX, QA and PM seats.",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

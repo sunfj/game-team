@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Game team presets",
+    "description": "Adds eight agent presets that staff a small game-development studio: producer, designer, tech lead, programmer, artist, UX designer, QA and PM. Pick a seat when creating a session. As the root session the producer delegates to the other seven; each specialist reports back and cannot start further agents, which keeps one routing hub and keeps generation separate from verification. Off means the presets disappear; existing sessions keep the composition they started with."
+  }
+}
